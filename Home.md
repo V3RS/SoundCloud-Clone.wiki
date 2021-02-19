@@ -1,5 +1,4 @@
-Welcome to the SoundCloud-Clone wiki!
-# Welcome to Passport wiki!
+# Welcome to the SoundCloud-Clone wiki!
 
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
